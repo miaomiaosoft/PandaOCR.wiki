@@ -1,0 +1,26 @@
+
+##### 演示版：
+- 可以理解为试用版或体验版，免费使用，通常来自引擎服务商官网提供的体验服务
+- PandaOCR默认使用演示版，即软件运行后直接就可以用，不需要填写KEY
+- 通常大部分演示版不支持指定识别语言，只有自动识别，有些只支持中英文，有的支持多语种，具体请自行逐个尝试
+
+##### API版：
+- 可以理解为付费版或私用版，但多数API版并不需要花钱购买，像百度的接口只要注册都会赠送几乎用不完的免费使用额度
+- API版相比演示版会更快速和稳定，如果使用频繁请务必转用API版，把演示版留给那些只是偶尔用用的人
+- 通常大部分API版支持指定识别语言，当然也支持自动识别，具体支持哪些语言可以参考接口官方开发文档
+
+#### 如何启用API版（以百度OCR为例）：
+##### 1. 修改配置文件
+
+- 修改引擎版本，找到你需要的引擎版本，修改后面的数值，通常1为API版，如图：
+- ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%881.jpg)
+- 接下来填写你从百度那获得的APIKEY和SECRETKEY，如图：
+- ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%882.jpg)
+- 保存配置文件，重启PandaOCR
+
+##### 2. 在程序界面上启用或切换
+- 鼠标左键点击引擎组合框，选择百度OCR，如图：
+- ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%883.jpg)
+- 鼠标右键点击引擎组合框，弹出版本切换窗口，修改版本和KEY，如图：
+- ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%884.jpg)
+- 点击保存按钮后即切换至API版
