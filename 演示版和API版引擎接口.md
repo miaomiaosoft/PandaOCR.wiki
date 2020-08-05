@@ -24,3 +24,6 @@
 - 鼠标右键点击引擎组合框，弹出版本切换窗口，修改版本和KEY，如图：
 - ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%884.jpg)
 - 点击确定按钮后即切换至API版
+
+#### 我太笨，有没有视频教程？
+- 参考：https://www.bilibili.com/video/BV1Vt4y1U7Es?p=2
