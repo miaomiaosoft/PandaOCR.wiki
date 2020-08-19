@@ -25,5 +25,5 @@
 - ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%884.jpg)
 - 点击确定按钮后即切换至API版
 
-#### 那问题来了，如何申请API版接口？
+#### 那问题来了，如何申请API版接口需要的KEY？
 - 参考：https://www.bilibili.com/video/BV1Vt4y1U7Es?p=2
