@@ -28,4 +28,4 @@
 - 点击确定按钮后即切换至API版
 
 #### 那问题来了，如何申请或注册API版接口需要的ID和KEY？
-- 参考：https://www.bilibili.com/video/BV1Vt4y1U7Es?p=2 （只参考注册部分）
+- 参考：https://www.bilibili.com/video/BV1Vt4y1U7Es?p=2 （由于新版变更了KEY填写格式，所以只参考视频里的注册部分！）
