@@ -16,7 +16,7 @@
 
 - 修改引擎版本，找到你需要的引擎版本，修改后面的数值，通常1为API版，如图：
 - ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%881.jpg)
-- 接下来填写你从百度那获得的APIKEY和SECRETKEY，如图：
+- 接下来填写你从百度那获得的APIKEY和SECRETKEY，以“|”符号分隔，如图：
 - ![](https://raw.githubusercontent.com/miaomiaosoft/PandaOCR/master/images/Tutorial/API%E7%89%882.jpg)
 - 保存配置文件，重启PandaOCR
 
