@@ -28,4 +28,5 @@
 - 点击确定按钮后即切换至API版
 
 #### 那问题来了，如何申请或注册API版接口需要的ID和KEY？
-- 参考：https://www.bilibili.com/video/BV1Vt4y1U7Es?p=2 （由于新版变更了KEY填写格式，所以只参考视频里的注册部分！）
+- 参考视频：https://www.bilibili.com/video/BV1Vt4y1U7Es?p=2 （由于新版变更了KEY填写格式，所以只参考视频里的注册部分！）
+- 各接口注册网址：https://github.com/miaomiaosoft/PandaOCR#api版接口申请默认使用免费的演示版--演示版和api版区别
